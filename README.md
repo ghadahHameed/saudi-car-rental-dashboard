@@ -27,11 +27,11 @@ The dataset is intended for analytical and demonstration purposes and does not r
 
 ### Sales Dashboard
 
-![Sales Dashboard](images/sales_dashboard.png)
+![Sales Dashboard](sales_dashboard.png)
 
 ### Forecast & Scenario Dashboard
 
-![Forecast Dashboard](images/forecast_dashboard.png)
+![Forecast Dashboard](forecast_dashboard.png)
 
 ## Key Insights
 
